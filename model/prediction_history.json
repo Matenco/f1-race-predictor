@@ -1439,7 +1439,7 @@
     }
   },
   {
-    "predicted_at": "2026-11-22T14:08:00.627925Z",
+    "predicted_at": "2026-11-29T05:50:52.061473Z",
     "race": {
       "name": "Qatar Grand Prix",
       "year": 2026,
@@ -1447,28 +1447,28 @@
       "circuit": "Lusail",
       "date": "2026-11-29"
     },
-    "mode": "blind",
+    "mode": "informed",
     "status": "pending",
     "predicted_top5": [
       [
         1,
-        "ANT"
+        "RUS"
       ],
       [
         2,
-        "LEC"
+        "ANT"
       ],
       [
         3,
-        "HAM"
+        "NOR"
       ],
       [
         4,
-        "VER"
+        "PIA"
       ],
       [
         5,
-        "PIA"
+        "VER"
       ]
     ]
   }
