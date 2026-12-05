@@ -1531,7 +1531,7 @@
     }
   },
   {
-    "predicted_at": "2026-11-30T06:28:08.903782Z",
+    "predicted_at": "2026-12-05T19:56:01.684344Z",
     "race": {
       "name": "Abu Dhabi Grand Prix",
       "year": 2026,
@@ -1539,7 +1539,7 @@
       "circuit": "Yas Marina",
       "date": "2026-12-06"
     },
-    "mode": "blind",
+    "mode": "informed",
     "status": "pending",
     "predicted_top5": [
       [
@@ -1548,11 +1548,11 @@
       ],
       [
         2,
-        "HAM"
+        "HAD"
       ],
       [
         3,
-        "LEC"
+        "RUS"
       ],
       [
         4,
